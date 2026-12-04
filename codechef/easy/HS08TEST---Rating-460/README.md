@@ -77,7 +77,7 @@ Example - Insufficient Funds
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T17:58:13.513Z  
+**Submitted:** 2026-12-04T17:58:34.716Z  
 
 ```c_cpp
 #include <stdio.h>
@@ -88,7 +88,7 @@ int main() {
     scanf("%d", &X);
     scanf("%f", &Y);
     if (X%5==0 && X+0.5<=Y){
-        printf("%0.2f\n", Y - X * 5 - 0.50);
+        printf("%0.2f\n", Y - X - 0.50);
     }
     else{
         printf("%0.2f\n", Y);
